@@ -1,0 +1,25 @@
+# KiCad
+*-backups/
+~*.lck
+*.kicad_prl
+fp-info-cache
+.history/
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Arduino build output
+build/
+
+# Blender autosaves
+*.blend1
+*.blend2
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
